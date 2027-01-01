@@ -26106,7 +26106,7 @@ Plan radio, cartes et détail de chaque zone : voir les images du briefing et le
 				}, -- end of ["color"]
 				["hidden"] = false,
 				["properties"] = {},
-				["radius"] = 2500,
+				["radius"] = 6000,
 				["x"] = -217391,
 				["y"] = -238497,
 			}, -- end of [3]
@@ -26502,7 +26502,7 @@ Plan radio, cartes et détail de chaque zone : voir les images du briefing et le
 				}, -- end of ["color"]
 				["hidden"] = false,
 				["properties"] = {},
-				["radius"] = 5000,
+				["radius"] = 5700,
 				["x"] = -28500,
 				["y"] = -118500,
 			}, -- end of [25]

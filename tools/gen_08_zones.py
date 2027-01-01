@@ -179,7 +179,7 @@ zone("combatZone_Flottille", C, 4000, "Z15 Antinavire — flottille devant Banda
        "route": [xy(C), xy((90000, 20000))]}], cat="ship")
 
 C = (-28500, -118500)   # contient les vedettes (à l'est) et la batterie Silkworm (sur l'île)
-zone("combatZone_AbuMusa", C, 5000, "Z16 Antinavire — vedettes et Silkworm d'Abu Musa", "Antinavire",
+zone("combatZone_AbuMusa", C, 5700, "Z16 Antinavire — vedettes et Silkworm d'Abu Musa", "Antinavire",
      "Les Gardiens de la révolution tiennent Abu Musa : un essaim de vedettes rapides à l'est de l'île et une "
      "batterie de missiles antinavires (HY-2 Silkworm) sur l'île. Couler les vedettes, détruire les lanceurs et leur "
      "radar ; SA-15 permanent sur l'île.",
